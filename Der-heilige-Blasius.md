@@ -1,0 +1,1 @@
+Hier entsteht das Kompendium zu allen wichtigen Notizen und Brainstorms für den Wichsprospekt.
